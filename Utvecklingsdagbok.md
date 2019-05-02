@@ -1,3 +1,11 @@
+## 2019-05-02
+### Vad gick bra?
+Jag lärde mig ett nytt verktyg där jag hade två element och behövde det ena i mitten och det andra åt sidan, jag skapade då ett tredje element för att använda display flex och space around vilket tillät mig att positionera elementen som jag ville. Implementera en meny som åkte ner när du klickade på hamburgar ikonen. Jag använde mig av och lärde mig mer om transition som bestämde hur snabbt menyn åkte neråt och till sin nya plats.  
+### Vad gick sämre?
+Inte så mycket gick dåligt, jag kunde kanske varit mer fokuserad och få mer gjort. 
+### Vad ska du göra nästa gång?
+Nästa gång behöver troligtvis vara hemma då jag behöver lägga till fler sidor och skapa innehåll i form av bilder och lägga till på min hemsida. Jag behöver skapa bilden för första sidan, bilder på t-shirts och påhittade varor till min webbshopp.  
+
 ## 2019-04-25
 ### Vad gick bra?
 Jag gjorde klart alla skisser för mobile och började jobba på startsidan för mobile hemsidan. 
