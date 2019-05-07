@@ -1,3 +1,11 @@
+## 2019-05-07
+### Vad gick bra?
+La till sidorna för varor och en produktsida. Arbetade och gjorde nästan klart sidan för varor. Jag använde ett grid för att enkelt få en bra layout på sidan och använda flera gånger text-align vilket är ett nytt verktyg för mig. För de olika varorna använda jag flex-wrap vilket gjorde det enkelt att efterlikna min skiss och få ett bra utseende på sidan. 
+### Vad gick sämre?
+Insåg att min skiss och design för hur varornas text och köpknappen ser ut kan vara problematiskt då om jag har ett långt produktnamn så skjuts köpknappen ned och ser okonsekvent ut med resten av produkterna och var köpknappen ligger, detta kan jag kanske fixa genom att ha en fast storlek av lådan och skapa ett grid där text kan ta upp mer eller mindre utrymme. Detta borde jag först ändra i skissen. 
+### Vad ska jag göra nästa gång?
+Fortsätta förbättra varor-sidan. Överväga skiss-ändringar. Arbeta på den tillagda tshirt sidan och gör så att den ser ut som skissen.
+
 ## 2019-05-02
 ### Vad gick bra?
 Jag lärde mig ett nytt verktyg där jag hade två element och behövde det ena i mitten och det andra åt sidan, jag skapade då ett tredje element för att använda display flex och space around vilket tillät mig att positionera elementen som jag ville. Implementera en meny som åkte ner när du klickade på hamburgar ikonen. Jag använde mig av och lärde mig mer om transition som bestämde hur snabbt menyn åkte neråt och till sin nya plats.  
