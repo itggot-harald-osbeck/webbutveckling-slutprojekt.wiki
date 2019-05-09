@@ -1,3 +1,11 @@
+## 2019-05-09
+### Vad gick bra?
+Gjorde klart produktsidan. Använde samma html element som jag använde på varorsidan för varan på produktsidan, detta gjorde jag genom att lägga till en klass på varje element och ändra på alla element med de två klasserna i css. Försökte justera hela min sida åt vänster med padding men det gjorde så att element putades utanför synen och bredden blev mer än 100%, lärde mig box-sizing kommandet och implementera det för att undvika problem med att justera sidan åt vänster med padding. 
+### Vad gick sämre?
+Inte så mycket 
+### Vad ska du göra nästa gång?
+Skapa skisser för desktop hemsidan, fortsätta att förbättra mobilsidorna, lägga till en kundvagns sidan och justera skisserna för mobil. Skapa mer innehåll, photoshopade t-shirtar och konst med stefan och gustav.
+
 ## 2019-05-07
 ### Vad gick bra?
 La till sidorna för varor och en produktsida. Arbetade och gjorde nästan klart sidan för varor. Jag använde ett grid för att enkelt få en bra layout på sidan och använda flera gånger text-align vilket är ett nytt verktyg för mig. För de olika varorna använda jag flex-wrap vilket gjorde det enkelt att efterlikna min skiss och få ett bra utseende på sidan. 
