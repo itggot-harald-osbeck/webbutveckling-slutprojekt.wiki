@@ -1,3 +1,10 @@
+## 2019-05-10
+### Vad gick bra?
+Ändrade mina mobilskisser, tog bort den separata sidan för konst och planerar istället att ha de på samma sidor som produkterna på en sida som heter "Varor & Konst". La till skisser för en kundvagnssida då jag insett att jag saknat en. 
+### Vad gick sämre?
+Försökte lägga till en kategorimeny för varor sidan men kunde ej få den att fungera som jag ville. I ett grid och display flex så låg menyn under produkterna och puttade inte ned de som jag ville. 
+### Vad ska du göra nästa gång?
+Fortsätta jobba, skissa desktop sidor. 
 ## 2019-05-09
 ### Vad gick bra?
 Gjorde klart produktsidan. Använde samma html element som jag använde på varorsidan för varan på produktsidan, detta gjorde jag genom att lägga till en klass på varje element och ändra på alla element med de två klasserna i css. Försökte justera hela min sida åt vänster med padding men det gjorde så att element putades utanför synen och bredden blev mer än 100%, lärde mig box-sizing kommandet och implementera det för att undvika problem med att justera sidan åt vänster med padding. 
