@@ -1,3 +1,10 @@
+## 2019-05-11
+### Vad gick bra?
+Skissade desktopsidorna, skapade och gjorde klart sidan för kundvagnen. Implementera bakåtknappar på två ställen, kundvagnen om t-shirt sidan som tar dig tillbaka till din förra sida. Detta gjorde jag med hjälp av javascript och window.history.back kommandot. 
+### Vad gick sämre?
+Allt gick relativt bra. Kände att jag mina desktopskisser blev dåliga i kvalité med lite innehåll på sidoran och en känsla av tomhet. 
+### Vad ska du göra nästa gång?
+Konvertera och göra desktopsidor för alla mobilsidor, samt göra diverse slutgörande ändringar inför deadline. Göra innehåll såsom bilder och konst. 
 ## 2019-05-10
 ### Vad gick bra?
 Ändrade mina mobilskisser, tog bort den separata sidan för konst och planerar istället att ha de på samma sidor som produkterna på en sida som heter "Varor & Konst". La till skisser för en kundvagnssida då jag insett att jag saknat en. 
