@@ -1,3 +1,9 @@
+## 2019-05-12
+### Vad gick bra?
+Skapade desktop sidor för alla mobilsidor. Flyttade och ändrade plats på menyn betydligt utan att ändra någon av menyns html, behövde inte skapa nya html element och gömma de andra utan kunde lägga samma meny i ett grid. 
+### Vad gick sämre?
+### Vad ska du göra nästa gång?
+
 ## 2019-05-11
 ### Vad gick bra?
 Skissade desktopsidorna, skapade och gjorde klart sidan för kundvagnen. Implementera bakåtknappar på två ställen, kundvagnen om t-shirt sidan som tar dig tillbaka till din förra sida. Detta gjorde jag med hjälp av javascript och window.history.back kommandot. 
