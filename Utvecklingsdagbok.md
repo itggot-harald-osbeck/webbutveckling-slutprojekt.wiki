@@ -1,8 +1,10 @@
 ## 2019-05-12
 ### Vad gick bra?
-Skapade desktop sidor för alla mobilsidor. Flyttade och ändrade plats på menyn betydligt utan att ändra någon av menyns html, behövde inte skapa nya html element och gömma de andra utan kunde lägga samma meny i ett grid. 
+Skapade desktop sidor för majoriteten av alla mobilsidor. Flyttade och ändrade plats på menyn betydligt utan att ändra någon av menyns html, behövde inte skapa nya html element och gömma de andra utan kunde lägga samma meny i ett grid. 
 ### Vad gick sämre?
+hHann inte riktigt klart, det finns diverse saker kvar att göra som att kopiera och skapa nya element för olika produkter på varorsidan, skapa jpegs av bilder och optimera dem storleksmässigt för mobil och desktop. Etc. 
 ### Vad ska du göra nästa gång?
+Göra klart projektet. 
 
 ## 2019-05-11
 ### Vad gick bra?
