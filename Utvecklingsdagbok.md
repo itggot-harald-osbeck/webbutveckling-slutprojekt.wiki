@@ -1,3 +1,10 @@
+## 2019-05-13
+### Vad gick bra?
+Jag lyckades implementera desktop sidor till alla mina mobilsidor på ett effektivt och stilrent sätt då jag inte behövde skapa t.ex kopior av html element eller annan redudant kod, utan jag behövde främst ändra och lägga till css.
+### Vad gick sämre och hur skulle jag förbättrat det?
+I och med att jag hade flera olika produkter och behövde olika produktsidor så blev mycket av htmlkoden redudant vilket kan försämra sidans inladdningshastighet. Optimeringen av sidan kunde alltså förbättrats. Detta till exempel med att använda stasis verktyget. Hann inte med att göra en av sidorna på min skiss "Hyllning", jag tänkte att sidan skulle vara ganska redundant och simpel och då jag blev försenad med mitt projekt skippade jag den. 
+### Vad ska du tänka på nästa projekt?
+Använda stasis för att förenkla min utvecklingsprocess och förminska min mängd redundant kod. 
 ## 2019-05-12
 ### Vad gick bra?
 Skapade desktop sidor för majoriteten av alla mobilsidor. Flyttade och ändrade plats på menyn betydligt utan att ändra någon av menyns html, behövde inte skapa nya html element och gömma de andra utan kunde lägga samma meny i ett grid. 
