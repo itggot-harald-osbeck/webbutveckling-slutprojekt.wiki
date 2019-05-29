@@ -1,3 +1,9 @@
+## 2019-05-29
+### Vad gick bra?
+Löste problemet med att mina element rörde sig inuti min meny när min sidas höjd påverkades genom att sätta en fast höjd som elementen ligger från toppen. Gjorde mina menyknappar mer tydliga som knappar genom att lägga till text skugga, på desktop implementerade jag även en hover pseudoklass då om jag hoverar över mina menyknappar så kommer det upp en border med inset box shadow så det tydlig ser ut som en låda.
+### Vad gick sämre?
+### Vad ska du göra nästa gång?
+
 ## 2019-05-13
 ### Vad gick bra?
 Jag lyckades implementera desktop sidor till alla mina mobilsidor på ett effektivt och stilrent sätt då jag inte behövde skapa t.ex kopior av html element eller annan redudant kod, utan jag behövde främst ändra och lägga till css.
